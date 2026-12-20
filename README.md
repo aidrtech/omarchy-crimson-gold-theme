@@ -9,10 +9,17 @@ Spicetify theme instructions [here](/spicetify-cg/spicetify-cmd.md)
 
 ## Preview
 ![Preview](preview.png)
-![Unlock Preview](preview-unlock.png)
+![Splash Preview](preview-splash.png)
 
-## Backgrounds
+## Wallpapers
 ![bg](backgrounds/1-crimson-gold.png)
 ![bg](backgrounds/2-crimson-gold.png)
 ![bg](backgrounds/3-crimson-gold.png)
 ![bg](backgrounds/4-crimson-gold.png)
+![bg](backgrounds/5-crimson-gold.jpg)
+![bg](backgrounds/6-crimson-gold.jpg)
+![bg](backgrounds/7-crimson-gold.jpg)
+![bg](backgrounds/8-crimson-gold.jpg)
+
+## Credits
+See [CREDITS.md](CREDITS.md).
